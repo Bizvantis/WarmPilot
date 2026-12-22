@@ -1,0 +1,9 @@
+# large or generated files
+work/
+data/azure2019_apps.npz
+__pycache__/
+*.pyc
+*.exe
+
+.vscode/
+.idea/
